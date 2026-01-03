@@ -65,6 +65,11 @@ export default {
           border: 'hsl(var(--sidebar-border))',
           ring: 'hsl(var(--sidebar-ring))',
         },
+        sender: {
+          DEFAULT: 'hsl(var(--sender))',
+          foreground: 'hsl(var(--sender-foreground))',
+        },
+        online: 'hsl(var(--online))',
       },
       borderRadius: {
         lg: 'var(--radius)',
